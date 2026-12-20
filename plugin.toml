@@ -1,0 +1,7 @@
+schema = 1
+id = "tern-omarchy"
+name = "Omarchy"
+version = "1.0.0"
+description = "Follow Omarchy’s active palette and light or dark appearance."
+icon = "palette"
+window = "window.luau"
