@@ -26,7 +26,8 @@
 	--ansi15: {{ color15 }};
 
 	--bg-1: {{ darker_background }};
-	--bg-2: {{ dark_background }};
+	/* Tint the chrome before Tern applies glass opacity to --bg-2. */
+	--tn-bg-2: {{ dark_background }};
 	--bg-4: color-mix(in srgb, var(--tv-fg) 6%, var(--tv-bg));
 	--bg-5: color-mix(in srgb, var(--tv-fg) 10%, var(--tv-bg));
 	--bg-6: color-mix(in srgb, var(--tv-fg) 14%, var(--tv-bg));
